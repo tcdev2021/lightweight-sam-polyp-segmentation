@@ -1,0 +1,10 @@
+torch
+torchvision
+monai
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+huggingface_hub
+git+https://github.com/facebookresearch/segment-anything.git

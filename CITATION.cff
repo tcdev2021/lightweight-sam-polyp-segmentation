@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the associated publication."
+title: "Lightweight SAM Fine-Tuning for Colonoscopy Polyp Segmentation"
+authors:
+  - family-names: "Dev"
+    given-names: "Tapas Chandra"
+repository-code: "https://github.com/tcdev2021/lightweight-sam-polyp-segmentation"
+preferred-citation:
+  type: conference-paper
+  title: "Lightweight SAM Fine-Tuning for Colonoscopy Polyp Segmentation"
+  authors:
+    - family-names: "Dev"
+      given-names: "Tapas Chandra"
+  year: 2025
+  doi: "10.1109/BECITHCON69222.2025.11504254"

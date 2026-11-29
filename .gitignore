@@ -1,0 +1,21 @@
+# Dataset
+Kvasir-SEG/
+*.zip
+
+# Model weights and cached embeddings
+*.pth
+*.pt
+feature_cache/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.cache/
+.DS_Store
